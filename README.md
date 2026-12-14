@@ -1,12 +1,12 @@
 <!-- Header banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Kunanon%20Intharaphol&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%26%20DevOps%20%C2%B7%20Computer%20Engineering%20%40%20KMITL&descAlignY=58&descSize=16" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Kunanon%20Intharaphol&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%C2%B7%20DevOps%20%C2%B7%20Computer%20Engineering%20%40%20KMITL&descAlignY=58&descSize=16" alt="header" />
 </p>
 
 <!-- Animated typing line -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Famous+%F0%9F%91%8B;I+build+full-stack+products+end+to+end;From+the+model%2C+to+the+API%2C+to+the+container;Looking+for+a+SWE+%2F+DevOps+co-op+(May%E2%80%93Oct+2027)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Fame+%F0%9F%91%8B;I+build+full-stack+products+end+to+end;From+the+model%2C+to+the+API%2C+to+the+container;Looking+for+a+SWE+%2F+DevOps+co-op+(May%E2%80%93Oct+2027)" alt="Typing SVG" />
   </a>
 </p>
 
