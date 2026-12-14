@@ -72,20 +72,20 @@ Computer Engineering student at **King Mongkut's Institute of Technology Ladkrab
   <tr>
     <td><b>Backend & APIs</b></td>
     <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,fastapi&perline=5" height="40" alt="nodejs,nestjs,go,fastapi" /></td>
-    <td>REST and WebSocket services, OOP service design, concurrency-safe transactions (locking, no double booking)</td>
+    <td>REST and WebSocket services, object-oriented domain design, authentication and payment flows</td>
     <td><sub>Smart Lab, Concert Ticket, RECISE</sub></td>
   </tr>
   <tr>
     <td><b>Data & Storage</b></td>
     <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase&perline=5" height="40" alt="postgres,mongodb,supabase,firebase" /></td>
     <td>Schema design and queries for SQL and NoSQL, file and object storage with MinIO</td>
-    <td><sub>Smart Lab, Concert Ticket, RECISE</sub></td>
+    <td><sub>Smart Lab, RECISE</sub></td>
   </tr>
   <tr>
     <td><b>DevOps & Infrastructure</b></td>
     <td><img src="https://skillicons.dev/icons?i=docker,linux,githubactions,git&perline=5" height="40" alt="docker,linux,githubactions,git" /></td>
     <td>Containerising services with Docker, running Linux servers, CI workflows with GitHub Actions</td>
-    <td><sub>Smart Lab, Concert Ticket, RECISE</sub></td>
+    <td><sub>Smart Lab, RECISE</sub></td>
   </tr>
   <tr>
     <td><b>AI / Machine Learning</b></td>
@@ -111,7 +111,7 @@ Computer Engineering student at **King Mongkut's Institute of Technology Ladkrab
 |---|---|---|---|
 | **RECISE** | Technical Lead, Full-Stack | AI cataract-screening device developed with Maharaj Nakorn Chiang Mai Hospital and tested on real patients | React, FastAPI, PyTorch, Firebase, Docker |
 | **Smart Lab Monitoring & Alerting** | Full-Stack Developer | Real-time platform that streams vibration-sensor data and alerts staff before lab equipment is damaged | React, NestJS, MongoDB, WebSocket, MQTT, MinIO, Docker |
-| **Concert Ticket Reservation** | Full-Stack Developer | Concurrency-safe seat booking using transaction-level locking to prevent double bookings | React, Go, Supabase, WebSocket, Docker |
+| **Concert Ticket Reservation** | Full-Stack Developer | Concert booking and merchandise store built with object-oriented design: events, zones, reservations, cart, payments and VIP members behind a REST API | FastAPI, Python, React, Bootstrap |
 | **NewsProof** | Technical Lead, NLP | Thai misinformation detection served on a web app, Chrome extension and LINE chatbot | Python, BERT, React, LINE Messaging API |
 
 ---
