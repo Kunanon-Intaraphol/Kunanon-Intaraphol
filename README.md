@@ -25,7 +25,7 @@ Computer Engineering student at **King Mongkut's Institute of Technology Ladkrab
 
 ## Recognition
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
       <h3>International Merit Award</h3>
@@ -56,21 +56,52 @@ Computer Engineering student at **King Mongkut's Institute of Technology Ladkrab
 
 ## Technical Skills
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,go,py,cpp&perline=10" alt="Languages" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,svelte,nodejs,nestjs,fastapi&perline=10" alt="Frontend and backend" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase&perline=10" alt="Databases" /><br/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,linux,githubactions,git,pytorch&perline=10" alt="DevOps and machine learning" />
-</p>
+<table width="100%">
+  <tr>
+    <th align="left" width="18%">Area</th>
+    <th align="left" width="24%">Stack</th>
+    <th align="left">What I can take on</th>
+    <th align="left" width="20%">Used in</th>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,svelte,ts&perline=5" height="40" alt="react,nextjs,svelte,ts" /></td>
+    <td>Responsive web apps, admin dashboards and real-time UIs that update over WebSocket</td>
+    <td><sub>RECISE, Smart Lab, Concert Ticket</sub></td>
+  </tr>
+  <tr>
+    <td><b>Backend & APIs</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,fastapi&perline=5" height="40" alt="nodejs,nestjs,go,fastapi" /></td>
+    <td>REST and WebSocket services, OOP service design, concurrency-safe transactions (locking, no double booking)</td>
+    <td><sub>Smart Lab, Concert Ticket, RECISE</sub></td>
+  </tr>
+  <tr>
+    <td><b>Data & Storage</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase,firebase&perline=5" height="40" alt="postgres,mongodb,supabase,firebase" /></td>
+    <td>Schema design and queries for SQL and NoSQL, file and object storage with MinIO</td>
+    <td><sub>Smart Lab, Concert Ticket, RECISE</sub></td>
+  </tr>
+  <tr>
+    <td><b>DevOps & Infrastructure</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,linux,githubactions,git&perline=5" height="40" alt="docker,linux,githubactions,git" /></td>
+    <td>Containerising services with Docker, running Linux servers, CI workflows with GitHub Actions</td>
+    <td><sub>Smart Lab, Concert Ticket, RECISE</sub></td>
+  </tr>
+  <tr>
+    <td><b>AI / Machine Learning</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,py&perline=5" height="40" alt="pytorch,py" /></td>
+    <td>Training CNN and BERT models and serving them behind an API for real users</td>
+    <td><sub>RECISE, NewsProof</sub></td>
+  </tr>
+  <tr>
+    <td><b>IoT & Embedded</b></td>
+    <td><img src="https://skillicons.dev/icons?i=arduino,cpp&perline=5" height="40" alt="arduino,cpp" /></td>
+    <td>Sensor data pipelines over MQTT, microcontroller and FPGA (VHDL) work</td>
+    <td><sub>Smart Lab</sub></td>
+  </tr>
+</table>
 
-| Area | Tools |
-|---|---|
-| Languages | TypeScript, JavaScript, Go, Python, C/C++ |
-| Frontend | React, Next.js, SvelteKit |
-| Backend | Node.js, NestJS, FastAPI, REST, WebSocket |
-| Data | PostgreSQL, MongoDB, Supabase, MinIO |
-| DevOps & Infrastructure | Docker, Linux, GitHub Actions, MQTT |
-| Machine Learning | PyTorch, computer vision (CNN), BERT fine-tuning |
+<sub><b>Languages:</b> TypeScript · JavaScript · Go · Python · C/C++ &nbsp;&nbsp;|&nbsp;&nbsp; <b>Also used:</b> MinIO · MQTT · WebSocket · Wireshark</sub>
 
 ---
 
